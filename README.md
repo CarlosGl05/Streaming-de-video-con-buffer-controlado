@@ -12,8 +12,6 @@ Este proyecto implementa una **simulación de streaming de video** en **C++** ut
 ├── README.md        # Este archivo
 └── .vscode/         # Configuración para desarrollo en VS Code
     ├── tasks.json
-    ├── launch.json
-    └── c_cpp_properties.json
 ```
 
 > ⚠️ **Importante:** El archivo `video.txt` **debe estar presente** en la misma carpeta que `main.cpp` para que la simulación funcione correctamente.
